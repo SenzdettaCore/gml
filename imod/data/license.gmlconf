@@ -1,0 +1,144 @@
+[License: 'MIT']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt'
+replace: 'l3, <year>, <copyright holders>'
+
+[License: 'Apache-2.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/Apache-2.0.txt'
+
+[License: 'BSD-2-Clause']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/BSD-2-Clause.txt'
+replace: 'l1, <year>, <owner>'
+
+[License: 'BSD-3-Clause']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/BSD-3-Clause.txt'
+replace: 'l1, <year>, <owner>'
+
+[License: 'ISC']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/ISC.txt'
+replace: 'l3, <year>, <owner>'
+
+[License: 'Zlib']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/Zlib.txt'
+
+[License: 'BSL-1.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/BSL-1.0.txt'
+
+[License: 'Artistic-2.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/Artistic-2.0.txt'
+
+[License: 'Unlicense']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/Unlicense.txt'
+
+[License: 'CC0-1.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC0-1.0.txt'
+
+[License: 'WTFPL']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/WTFPL.txt'
+
+[License: 'GPL-2.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-2.0-only.txt'
+
+[License: 'GPL-3.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-3.0-only.txt'
+
+[License: 'AGPL-3.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/AGPL-3.0-only.txt'
+
+[License: 'LGPL-2.1']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/LGPL-2.1-only.txt'
+
+[License: 'LGPL-3.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/LGPL-3.0-only.txt'
+
+[License: 'MPL-2.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/MPL-2.0.txt'
+
+[License: 'EPL-2.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/EPL-2.0.txt'
+
+[License: 'CC-BY-4.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-4.0.txt'
+
+[License: 'CC-BY-SA-4.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-SA-4.0.txt'
+
+[License: '0BSD']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/0BSD.txt'
+replace: 'l1, YEAR, AUTHOR EMAIL'
+
+[License: 'BSD-4-Clause']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/BSD-4-Clause.txt'
+replace: 'l1, <year>, <owner>'
+
+[License: 'Apache-1.1']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/Apache-1.1.txt'
+
+[License: 'EPL-1.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/EPL-1.0.txt'
+
+[License: 'MPL-1.1']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/MPL-1.1.txt'
+
+[License: 'CDDL-1.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/CDDL-1.0.txt'
+
+[License: 'CPL-1.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/CPL-1.0.txt'
+
+[License: 'EUPL-1.2']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/EUPL-1.2.txt'
+
+[License: 'OSL-3.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/OSL-3.0.txt'
+
+[License: 'AFL-3.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/AFL-3.0.txt'
+
+[License: 'MS-PL']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/MS-PL.txt'
+
+[License: 'MS-RL']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/MS-RL.txt'
+
+[License: 'NCSA']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/NCSA.txt'
+replace: 'l3-5, <Year>, <Owner Organization Name>, <Name of Development Group>, <Name of Institution>, <URL for Development Group/Institution>'
+
+[License: 'PostgreSQL']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/PostgreSQL.txt'
+
+[License: 'Python-2.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/Python-2.0.txt'
+
+[License: 'PHP-3.01']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/PHP-3.01.txt'
+
+[License: 'Ruby']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/Ruby.txt'
+
+[License: 'OFL-1.1']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/OFL-1.1.txt'
+
+[License: 'GFDL-1.3']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/GFDL-1.3-only.txt'
+
+[License: 'CC-BY-NC-4.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-NC-4.0.txt'
+
+[License: 'CC-BY-NC-SA-4.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-NC-SA-4.0.txt'
+
+[License: 'CC-BY-ND-4.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-ND-4.0.txt'
+
+[License: 'CC-BY-NC-ND-4.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-NC-ND-4.0.txt'
+
+[License: 'BUSL-1.1']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/BUSL-1.1.txt'
+
+[License: 'SSPL-1.0']
+download: 'https://raw.githubusercontent.com/spdx/license-list-data/main/text/SSPL-1.0.txt'
+
+[License: 'NPSL']
+download: 'https://raw.githubusercontent.com/nmap/nmap/master/LICENSE'
